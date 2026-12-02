@@ -1,7 +1,7 @@
 <div align="center">
 
 # DuoPlay
-![DuoPlay banner](assets/banner.png)
+![DuoPlay banner](assets/Duoplay-image.jpg)
 
 **A desktop audio and video player built with Python and Tkinter**
 
